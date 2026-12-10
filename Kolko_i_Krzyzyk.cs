@@ -52,7 +52,7 @@ public class Game
     }
 }
 
-public class destroyMicroslop
+public class ticTacToe
 {
     public static void manual()
     {
